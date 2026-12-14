@@ -1,5 +1,3 @@
-seljeDrive Document Library for OneDrive
-
 MIT License
 
 Copyright (c) Seljenes Konsult (seljeSoft) - https://seljenes.no
