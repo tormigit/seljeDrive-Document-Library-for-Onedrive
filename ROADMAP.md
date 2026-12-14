@@ -7,6 +7,7 @@ Summary: WordPress plugin that shows a shared OneDrive (Personal) folder as a do
 Repo: https://github.com/tormigit/seljeDrive-Document-Library-for-Onedrive
 
 ## Now
+- [ ] Release 1.0.2 on WordPress.org: push to GitHub, copy to SVN trunk, tag 1.0.2 (built and committed locally; tested up to WP 7.2, MIT, Buy Me a Coffee, Skrivline link removed)
 
 ## Next
 

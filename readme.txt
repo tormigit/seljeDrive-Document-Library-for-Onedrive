@@ -2,9 +2,9 @@
 Contributors: Seljenes
 Tags: onedrive, microsoft, documents, library, shortcode
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -235,6 +235,13 @@ Where do I find `YOUR_LIBRARY_ID`?
 
 == Changelog ==
 
+= 1.0.2 =
+
+- Tested up to WordPress 7.2
+- License changed to MIT (a permissive, GPL-compatible license)
+- Donate button and donate link now go to Buy Me a Coffee (buymeacoffee.com/seljesoft)
+- Admin sidebar: sTimeFlow is now described as a timeline builder; removed the skrivline link (the app has closed)
+
 = 1.0.1 =
 
 - Tested up to WordPress 7.1
@@ -291,6 +298,10 @@ Where do I find `YOUR_LIBRARY_ID`?
 - Initial public release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+
+WordPress 7.2 compatibility, MIT license, new donate link and updated admin sidebar links. No database changes required.
 
 = 1.0.1 =
 
