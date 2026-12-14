@@ -1,0 +1,526 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: seljeDrive Document Library for OneDrive 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 22:01+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Cascade\n"
+"X-Domain: seljedrive-document-library-for-onedrive\n"
+
+#: seljedrive-document-library-for-onedrive.php:45
+msgid "Settings"
+msgstr ""
+
+#: includes/class-sodl-admin.php:92 includes/class-sodl-admin.php:93
+msgid "seljeDrive Documentation"
+msgstr ""
+
+#: includes/class-sodl-admin.php:104
+msgid "Documentation file not found."
+msgstr ""
+
+#: includes/class-sodl-admin.php:148 templates/admin-page.php:355
+#: templates/admin-page.php:426
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-sodl-admin.php:162 includes/class-sodl-admin.php:462
+msgid "Copy"
+msgstr ""
+
+#: includes/class-sodl-admin.php:163
+msgid "Copied"
+msgstr ""
+
+#: includes/class-sodl-admin.php:164 includes/class-sodl-admin.php:463
+msgid "Copy shortcode"
+msgstr ""
+
+#: includes/class-sodl-admin.php:409
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-sodl-admin.php:414
+msgid ""
+"Client ID looks invalid. Use the Application (client) ID (a GUID), not the "
+"client secret value."
+msgstr ""
+
+#: includes/class-sodl-admin.php:416
+msgid ""
+"Client secret value looks invalid. Use the client secret VALUE, not the "
+"Secret ID."
+msgstr ""
+
+#: includes/class-sodl-admin.php:418
+msgid ""
+"Please enter a valid Client ID and client secret value, then click Save."
+msgstr ""
+
+#: includes/class-sodl-admin.php:421
+msgid "Connected successfully."
+msgstr ""
+
+#: includes/class-sodl-admin.php:423
+msgid "Disconnected."
+msgstr ""
+
+#: includes/class-sodl-admin.php:426
+msgid "Library saved."
+msgstr ""
+
+#: includes/class-sodl-admin.php:428
+msgid "Library deleted."
+msgstr ""
+
+#: includes/class-sodl-admin.php:432
+msgid "OAuth error: invalid state. Please try connecting again."
+msgstr ""
+
+#: includes/class-sodl-admin.php:434
+msgid ""
+"OAuth error: failed to obtain token. Check your credentials and try again."
+msgstr ""
+
+#: includes/class-sodl-admin.php:461
+msgid "Delete this library?"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:86
+msgid "Search…"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:87
+msgid "Search"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:88
+msgid "Clear"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:89
+msgid "Root"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:90
+msgid "Folder"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:91 templates/admin-page.php:147
+#: templates/admin-page.php:215
+msgid "Name"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:92
+msgid "Modified"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:93
+msgid "Size"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:94
+msgid "Actions"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:95
+msgid "No items found."
+msgstr ""
+
+#: includes/class-sodl-plugin.php:96
+msgid "Open"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:97
+msgid "Download"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:98
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:99
+msgid "Searching…"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:100
+msgid "Failed to load items."
+msgstr ""
+
+#: includes/class-sodl-plugin.php:101
+msgid "Failed to load items. HTTP {status}{detail}"
+msgstr ""
+
+#: includes/class-sodl-plugin.php:102
+msgid "Search failed."
+msgstr ""
+
+#: includes/class-sodl-plugin.php:103
+msgid "Search failed. HTTP {status}{detail}"
+msgstr ""
+
+#: includes/class-sodl-rest.php:84
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: templates/admin-page.php:14
+msgid "seljeDrive Document Library for OneDrive"
+msgstr ""
+
+#: templates/admin-page.php:16
+msgid ""
+"Connect a OneDrive folder as an embedded document library via shortcode."
+msgstr ""
+
+#: templates/admin-page.php:24
+msgid "Donate"
+msgstr ""
+
+#: templates/admin-page.php:37
+msgid "seljeDrive: WordPress security keys have changed."
+msgstr ""
+
+#: templates/admin-page.php:38
+msgid ""
+"The encrypted client secret can no longer be decrypted. Please re-enter your "
+"client secret value and click Save, then reconnect to Microsoft."
+msgstr ""
+
+#: templates/admin-page.php:44
+msgid "seljeDrive: Microsoft connection has expired or been revoked."
+msgstr ""
+
+#: templates/admin-page.php:45
+msgid ""
+"Document libraries will not load until you reconnect. Click Disconnect, then "
+"Connect Microsoft again."
+msgstr ""
+
+#: templates/admin-page.php:54
+msgid "Microsoft OAuth"
+msgstr ""
+
+#: templates/admin-page.php:63
+msgid "Client ID"
+msgstr ""
+
+#: templates/admin-page.php:64
+msgid ""
+"The Application (client) ID from your Azure App Registration. It is a GUID "
+"found in Azure Portal → App registrations → your app → Overview."
+msgstr ""
+
+#: templates/admin-page.php:70
+msgid "Application (client) ID from your Azure App Registration (a GUID)."
+msgstr ""
+
+#: templates/admin-page.php:76
+msgid "Client secret value"
+msgstr ""
+
+#: templates/admin-page.php:77
+msgid ""
+"Paste the client secret VALUE from Azure Portal → Certificates & secrets. "
+"Leave blank to keep the existing secret. Do not paste the Secret ID here."
+msgstr ""
+
+#: templates/admin-page.php:84
+msgid ""
+"Leave blank to keep the existing secret. Paste the secret VALUE — not the "
+"Secret ID."
+msgstr ""
+
+#: templates/admin-page.php:88
+msgid "Save"
+msgstr ""
+
+#: templates/admin-page.php:92
+msgid "Redirect URI:"
+msgstr ""
+
+#: templates/admin-page.php:93
+msgid ""
+"Copy this URL and add it as a Redirect URI (Platform: Web) in your Azure App "
+"Registration. Required for the OAuth login flow to work."
+msgstr ""
+
+#: templates/admin-page.php:102 templates/admin-page.php:112
+msgid "Status:"
+msgstr ""
+
+#: templates/admin-page.php:103
+msgid "Connected"
+msgstr ""
+
+#: templates/admin-page.php:108
+msgid "Disconnect"
+msgstr ""
+
+#: templates/admin-page.php:113
+msgid "Not connected"
+msgstr ""
+
+#: templates/admin-page.php:117 templates/admin-page.php:121
+msgid "Connect Microsoft"
+msgstr ""
+
+#: templates/admin-page.php:125
+msgid "Client ID must be the Application (client) ID (a GUID)."
+msgstr ""
+
+#: templates/admin-page.php:127
+msgid ""
+"Client secret value is missing. Paste the client secret value and click Save."
+msgstr ""
+
+#: templates/admin-page.php:129
+msgid ""
+"Client secret value looks like a Secret ID. Use the client secret value "
+"instead."
+msgstr ""
+
+#: templates/admin-page.php:131
+msgid ""
+"Enter a valid Client ID and client secret value, click Save, then connect."
+msgstr ""
+
+#: templates/admin-page.php:139
+msgid "Libraries"
+msgstr ""
+
+#: templates/admin-page.php:142
+msgid "No libraries yet."
+msgstr ""
+
+#: templates/admin-page.php:148 templates/admin-page.php:240
+msgid "Access"
+msgstr ""
+
+#: templates/admin-page.php:149
+msgid "Shortcode"
+msgstr ""
+
+#: templates/admin-page.php:184
+msgid "Edit"
+msgstr ""
+
+#: templates/admin-page.php:192 templates/admin-page.php:334
+msgid "Delete"
+msgstr ""
+
+#: templates/admin-page.php:204
+msgid "Edit Library"
+msgstr ""
+
+#: templates/admin-page.php:204 templates/admin-page.php:329
+msgid "Add Library"
+msgstr ""
+
+#: templates/admin-page.php:216
+msgid ""
+"A label to identify this library in the admin. Not shown to visitors on the "
+"front end."
+msgstr ""
+
+#: templates/admin-page.php:227
+msgid "Folder Share URL"
+msgstr ""
+
+#: templates/admin-page.php:228
+msgid ""
+"The sharing link for your OneDrive folder, typically starting with https://"
+"1drv.ms/... Create it in OneDrive by right-clicking a folder → Share → Copy "
+"link."
+msgstr ""
+
+#: templates/admin-page.php:234
+msgid ""
+"Typically a https://1drv.ms/... link from OneDrive → right-click folder → "
+"Share → Copy link."
+msgstr ""
+
+#: templates/admin-page.php:241
+msgid ""
+"Controls who can view this document library on the front end. Public = "
+"anyone, Logged-in users = only WordPress users who are signed in, Specific "
+"roles = only users with the selected roles."
+msgstr ""
+
+#: templates/admin-page.php:246
+msgid "Public"
+msgstr ""
+
+#: templates/admin-page.php:247
+msgid "Logged-in users"
+msgstr ""
+
+#: templates/admin-page.php:248
+msgid "Specific roles"
+msgstr ""
+
+#: templates/admin-page.php:254
+msgid "Allowed roles"
+msgstr ""
+
+#: templates/admin-page.php:255
+msgid ""
+"Select which user roles can view this library. Only applies when Access is "
+"set to Specific roles."
+msgstr ""
+
+#: templates/admin-page.php:268
+msgid "Customization"
+msgstr ""
+
+#: templates/admin-page.php:273
+msgid "Hide Open button"
+msgstr ""
+
+#: templates/admin-page.php:274
+msgid ""
+"Hides the Open button that opens the file in OneDrive. Files can still be "
+"downloaded unless Download is also hidden."
+msgstr ""
+
+#: templates/admin-page.php:278
+msgid "Hide Download button"
+msgstr ""
+
+#: templates/admin-page.php:279
+msgid ""
+"Hides the Download button. Files can still be opened in OneDrive unless Open "
+"is also hidden."
+msgstr ""
+
+#: templates/admin-page.php:283
+msgid "Remove header from frontend"
+msgstr ""
+
+#: templates/admin-page.php:284
+msgid ""
+"Removes the library title and breadcrumb navigation bar shown above the file "
+"list on the front end."
+msgstr ""
+
+#: templates/admin-page.php:288
+msgid "Icon is preview of file content"
+msgstr ""
+
+#: templates/admin-page.php:289
+msgid ""
+"Shows a thumbnail image preview for image files instead of a generic file "
+"icon. May slightly slow down loading for large folders."
+msgstr ""
+
+#: templates/admin-page.php:292
+msgid "Frontend language"
+msgstr ""
+
+#: templates/admin-page.php:293
+msgid ""
+"The language used for UI elements (buttons, labels, breadcrumbs) in the "
+"embedded library. Defaults to the WordPress site language."
+msgstr ""
+
+#: templates/admin-page.php:295
+msgid "Default (site language)"
+msgstr ""
+
+#: templates/admin-page.php:306
+msgid "Root folder label"
+msgstr ""
+
+#: templates/admin-page.php:307
+msgid ""
+"Custom label for the top-level folder shown in the breadcrumb navigation. "
+"Leave blank to use the folder name from OneDrive."
+msgstr ""
+
+#: templates/admin-page.php:315
+msgid "Allowed file extensions"
+msgstr ""
+
+#: templates/admin-page.php:316
+msgid ""
+"Comma-separated list of file extensions to show (e.g. pdf,docx,xlsx). Leave "
+"blank to show all file types. No dots needed."
+msgstr ""
+
+#: templates/admin-page.php:322
+msgid "Leave blank to show all file types."
+msgstr ""
+
+#: templates/admin-page.php:329
+msgid "Update Library"
+msgstr ""
+
+#: templates/admin-page.php:332
+msgid "Cancel"
+msgstr ""
+
+#: templates/admin-page.php:346
+msgid "-FROM THE DEVELOPER-"
+msgstr ""
+
+#: templates/admin-page.php:350
+msgid "Developer webpage"
+msgstr ""
+
+#: templates/admin-page.php:360
+msgid "Other plugins"
+msgstr ""
+
+#: templates/admin-page.php:364
+msgid "seljeDrive Document Library for Google Drive"
+msgstr ""
+
+#: templates/admin-page.php:369
+msgid "selje Visitors Flags"
+msgstr ""
+
+#: templates/admin-page.php:374
+msgid "Other software"
+msgstr ""
+
+#: templates/admin-page.php:378
+msgid ""
+"Leagues 4 Friends - Run any league or tournament with your friends or foes"
+msgstr ""
+
+#: templates/admin-page.php:383
+msgid "sTimeFlow - timeline builder"
+msgstr ""
+
+#: templates/admin-page.php:388
+msgid "skrivline - your notetaking app"
+msgstr ""
+
+#: templates/admin-page.php:393
+msgid "Contact"
+msgstr ""
+
+#: templates/admin-page.php:397
+msgid "Discord"
+msgstr ""
+
+#: templates/admin-page.php:402
+msgid "seljeSoft"
+msgstr ""
+
+#: templates/admin-page.php:407
+msgid "Visit our vacation homes"
+msgstr ""
+
+#: templates/admin-page.php:411
+msgid "Sansel Rental - your vacation homes in Norway and Spain"
+msgstr ""
+
+#: templates/admin-page.php:427
+msgid "Close"
+msgstr ""

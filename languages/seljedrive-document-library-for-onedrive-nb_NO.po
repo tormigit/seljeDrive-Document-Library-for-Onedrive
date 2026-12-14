@@ -1,0 +1,590 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: seljeDrive Document Library for OneDrive 1.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-25 22:01+0200\n"
+"PO-Revision-Date: 2026-09-25 22:15+0200\n"
+"Last-Translator: Tormod Seljenes <seljesoft@seljenes.no>\n"
+"Language-Team: Norwegian Bokmål\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.8\n"
+"X-Domain: seljeDrive-Document-Library-for-OneDrive\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: seljedrive-document-library-for-onedrive.php:45
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: includes/class-sodl-admin.php:92 includes/class-sodl-admin.php:93
+msgid "seljeDrive Documentation"
+msgstr "seljeDrive-dokumentasjon"
+
+#: includes/class-sodl-admin.php:104
+msgid "Documentation file not found."
+msgstr "Dokumentasjonsfil ikke funnet."
+
+#: includes/class-sodl-admin.php:148 templates/admin-page.php:355
+#: templates/admin-page.php:426
+msgid "Documentation"
+msgstr "Dokumentasjon"
+
+#: includes/class-sodl-admin.php:162 includes/class-sodl-admin.php:462
+msgid "Copy"
+msgstr "Kopier"
+
+#: includes/class-sodl-admin.php:163
+msgid "Copied"
+msgstr "Kopiert"
+
+#: includes/class-sodl-admin.php:164 includes/class-sodl-admin.php:463
+msgid "Copy shortcode"
+msgstr "Kopier kortkode"
+
+#: includes/class-sodl-admin.php:409
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: includes/class-sodl-admin.php:414
+msgid ""
+"Client ID looks invalid. Use the Application (client) ID (a GUID), not the "
+"client secret value."
+msgstr ""
+"Klient-ID ser ugyldig ut. Bruk Application (client) ID (en GUID), ikke "
+"klienthemmelighetens verdi."
+
+#: includes/class-sodl-admin.php:416
+msgid ""
+"Client secret value looks invalid. Use the client secret VALUE, not the "
+"Secret ID."
+msgstr ""
+"Klienthemmelighetens verdi ser ugyldig ut. Bruk VERDIEN til "
+"klienthemmeligheten, ikke Secret ID."
+
+#: includes/class-sodl-admin.php:418
+msgid ""
+"Please enter a valid Client ID and client secret value, then click Save."
+msgstr ""
+"Skriv inn en gyldig klient-ID og klienthemmelighetens verdi, og klikk "
+"deretter Lagre."
+
+#: includes/class-sodl-admin.php:421
+msgid "Connected successfully."
+msgstr "Tilkoblingen var vellykket."
+
+#: includes/class-sodl-admin.php:423
+msgid "Disconnected."
+msgstr "Frakoblet."
+
+#: includes/class-sodl-admin.php:426
+msgid "Library saved."
+msgstr "Biblioteket er lagret."
+
+#: includes/class-sodl-admin.php:428
+msgid "Library deleted."
+msgstr "Biblioteket er slettet."
+
+#: includes/class-sodl-admin.php:432
+msgid "OAuth error: invalid state. Please try connecting again."
+msgstr "OAuth-feil: ugyldig tilstand. Prøv å koble til på nytt."
+
+#: includes/class-sodl-admin.php:434
+msgid ""
+"OAuth error: failed to obtain token. Check your credentials and try again."
+msgstr ""
+"OAuth-feil: kunne ikke hente token. Kontroller påloggingsopplysningene og "
+"prøv igjen."
+
+#: includes/class-sodl-admin.php:461
+msgid "Delete this library?"
+msgstr "Vil du slette dette biblioteket?"
+
+#: includes/class-sodl-plugin.php:86
+msgid "Search…"
+msgstr "Søk …"
+
+#: includes/class-sodl-plugin.php:87
+msgid "Search"
+msgstr "Søk"
+
+#: includes/class-sodl-plugin.php:88
+msgid "Clear"
+msgstr "Tøm"
+
+#: includes/class-sodl-plugin.php:89
+msgid "Root"
+msgstr "Rot"
+
+#: includes/class-sodl-plugin.php:90
+msgid "Folder"
+msgstr "Mappe"
+
+#: includes/class-sodl-plugin.php:91 templates/admin-page.php:147
+#: templates/admin-page.php:215
+msgid "Name"
+msgstr "Navn"
+
+#: includes/class-sodl-plugin.php:92
+msgid "Modified"
+msgstr "Endret"
+
+#: includes/class-sodl-plugin.php:93
+msgid "Size"
+msgstr "Størrelse"
+
+#: includes/class-sodl-plugin.php:94
+msgid "Actions"
+msgstr "Handlinger"
+
+#: includes/class-sodl-plugin.php:95
+msgid "No items found."
+msgstr "Ingen elementer funnet."
+
+#: includes/class-sodl-plugin.php:96
+msgid "Open"
+msgstr "Åpne"
+
+#: includes/class-sodl-plugin.php:97
+msgid "Download"
+msgstr "Last ned"
+
+#: includes/class-sodl-plugin.php:98
+msgid "Loading…"
+msgstr "Laster …"
+
+#: includes/class-sodl-plugin.php:99
+msgid "Searching…"
+msgstr "Søker …"
+
+#: includes/class-sodl-plugin.php:100
+msgid "Failed to load items."
+msgstr "Kunne ikke laste inn elementer."
+
+#: includes/class-sodl-plugin.php:101
+msgid "Failed to load items. HTTP {status}{detail}"
+msgstr "Kunne ikke laste inn elementer. HTTP {status}{detail}"
+
+#: includes/class-sodl-plugin.php:102
+msgid "Search failed."
+msgstr "Søket mislyktes."
+
+#: includes/class-sodl-plugin.php:103
+msgid "Search failed. HTTP {status}{detail}"
+msgstr "Søket mislyktes. HTTP {status}{detail}"
+
+#: includes/class-sodl-rest.php:84
+msgid "Too many requests. Please try again later."
+msgstr "For mange forespørsler. Prøv igjen senere."
+
+#: templates/admin-page.php:14
+msgid "seljeDrive Document Library for OneDrive"
+msgstr "seljeDrive dokumentbibliotek for OneDrive"
+
+#: templates/admin-page.php:16
+msgid ""
+"Connect a OneDrive folder as an embedded document library via shortcode."
+msgstr ""
+"Koble til en OneDrive-mappe som et innebygd dokumentbibliotek via kortkode."
+
+#: templates/admin-page.php:24
+msgid "Donate"
+msgstr "Doner"
+
+#: templates/admin-page.php:37
+msgid "seljeDrive: WordPress security keys have changed."
+msgstr "seljeDrive: WordPress-sikkerhetsnøklene er endret."
+
+#: templates/admin-page.php:38
+msgid ""
+"The encrypted client secret can no longer be decrypted. Please re-enter your "
+"client secret value and click Save, then reconnect to Microsoft."
+msgstr ""
+"Den krypterte klienthemmeligheten kan ikke lenger dekrypteres. Skriv inn "
+"klienthemmelighetens verdi på nytt, klikk Lagre og koble deretter til "
+"Microsoft igjen."
+
+#: templates/admin-page.php:44
+msgid "seljeDrive: Microsoft connection has expired or been revoked."
+msgstr ""
+"seljeDrive: Tilkoblingen til Microsoft har utløpt eller blitt tilbakekalt."
+
+#: templates/admin-page.php:45
+msgid ""
+"Document libraries will not load until you reconnect. Click Disconnect, then "
+"Connect Microsoft again."
+msgstr ""
+"Dokumentbibliotekene lastes ikke før du kobler til på nytt. Klikk Koble fra, "
+"og deretter Koble til Microsoft igjen."
+
+#: templates/admin-page.php:54
+msgid "Microsoft OAuth"
+msgstr "Microsoft OAuth"
+
+#: templates/admin-page.php:63
+msgid "Client ID"
+msgstr "Client ID"
+
+#: templates/admin-page.php:64
+msgid ""
+"The Application (client) ID from your Azure App Registration. It is a GUID "
+"found in Azure Portal → App registrations → your app → Overview."
+msgstr ""
+"Application (client) ID fra appregistreringen din i Azure. Det er en GUID "
+"som du finner i Azure Portal → App registrations → appen din → Overview."
+
+#: templates/admin-page.php:70
+msgid "Application (client) ID from your Azure App Registration (a GUID)."
+msgstr "Application (client) ID fra appregistreringen din i Azure (en GUID)."
+
+#: templates/admin-page.php:76
+msgid "Client secret value"
+msgstr "Client secret value"
+
+#: templates/admin-page.php:77
+msgid ""
+"Paste the client secret VALUE from Azure Portal → Certificates & secrets. "
+"Leave blank to keep the existing secret. Do not paste the Secret ID here."
+msgstr ""
+"Lim inn VERDIEN til klienthemmeligheten fra Azure Portal → Certificates & "
+"secrets. La feltet stå tomt for å beholde den eksisterende hemmeligheten. "
+"Ikke lim inn Secret ID her."
+
+#: templates/admin-page.php:84
+msgid ""
+"Leave blank to keep the existing secret. Paste the secret VALUE — not the "
+"Secret ID."
+msgstr ""
+"La feltet stå tomt for å beholde den eksisterende hemmeligheten. Lim inn "
+"VERDIEN til hemmeligheten – ikke Secret ID."
+
+#: templates/admin-page.php:88
+msgid "Save"
+msgstr "Lagre"
+
+#: templates/admin-page.php:92
+msgid "Redirect URI:"
+msgstr "Omdirigerings-URI:"
+
+#: templates/admin-page.php:93
+msgid ""
+"Copy this URL and add it as a Redirect URI (Platform: Web) in your Azure App "
+"Registration. Required for the OAuth login flow to work."
+msgstr ""
+"Kopier denne URL-en og legg den til som Redirect URI (Platform: Web) i "
+"appregistreringen din i Azure. Dette er nødvendig for at OAuth-innloggingen "
+"skal fungere."
+
+#: templates/admin-page.php:102 templates/admin-page.php:112
+msgid "Status:"
+msgstr "Status:"
+
+#: templates/admin-page.php:103
+msgid "Connected"
+msgstr "Tilkoblet"
+
+#: templates/admin-page.php:108
+msgid "Disconnect"
+msgstr "Koble fra"
+
+#: templates/admin-page.php:113
+msgid "Not connected"
+msgstr "Ikke tilkoblet"
+
+#: templates/admin-page.php:117 templates/admin-page.php:121
+msgid "Connect Microsoft"
+msgstr "Koble til Microsoft"
+
+#: templates/admin-page.php:125
+msgid "Client ID must be the Application (client) ID (a GUID)."
+msgstr "Klient-ID må være Application (client) ID (en GUID)."
+
+#: templates/admin-page.php:127
+msgid ""
+"Client secret value is missing. Paste the client secret value and click Save."
+msgstr ""
+"Klienthemmelighet (verdi) mangler. Lim inn klienthemmelighetens verdi og "
+"klikk Lagre."
+
+#: templates/admin-page.php:129
+msgid ""
+"Client secret value looks like a Secret ID. Use the client secret value "
+"instead."
+msgstr ""
+"Klienthemmelighet (verdi) ser ut som en Secret ID. Bruk klienthemmelighetens "
+"verdi i stedet."
+
+#: templates/admin-page.php:131
+msgid ""
+"Enter a valid Client ID and client secret value, click Save, then connect."
+msgstr ""
+"Skriv inn en gyldig klient-ID og klienthemmelighetens verdi, klikk Lagre og "
+"koble deretter til."
+
+#: templates/admin-page.php:139
+msgid "Libraries"
+msgstr "Biblioteker"
+
+#: templates/admin-page.php:142
+msgid "No libraries yet."
+msgstr "Ingen biblioteker ennå."
+
+#: templates/admin-page.php:148 templates/admin-page.php:240
+msgid "Access"
+msgstr "Tilgang"
+
+#: templates/admin-page.php:149
+msgid "Shortcode"
+msgstr "Kortkode"
+
+#: templates/admin-page.php:184
+msgid "Edit"
+msgstr "Rediger"
+
+#: templates/admin-page.php:192 templates/admin-page.php:334
+msgid "Delete"
+msgstr "Slett"
+
+#: templates/admin-page.php:204
+msgid "Edit Library"
+msgstr "Rediger bibliotek"
+
+#: templates/admin-page.php:204 templates/admin-page.php:329
+msgid "Add Library"
+msgstr "Legg til bibliotek"
+
+#: templates/admin-page.php:216
+msgid ""
+"A label to identify this library in the admin. Not shown to visitors on the "
+"front end."
+msgstr ""
+"Et navn som identifiserer dette biblioteket i administrasjonen. Vises ikke "
+"for besøkende på nettstedet."
+
+#: templates/admin-page.php:227
+msgid "Folder Share URL"
+msgstr "Delelenke til mappe"
+
+#: templates/admin-page.php:228
+msgid ""
+"The sharing link for your OneDrive folder, typically starting with https://"
+"1drv.ms/... Create it in OneDrive by right-clicking a folder → Share → Copy "
+"link."
+msgstr ""
+"Delingslenken til OneDrive-mappen din, som vanligvis starter med https://"
+"1drv.ms/... Opprett den i OneDrive ved å høyreklikke en mappe → Del → Kopier "
+"kobling."
+
+#: templates/admin-page.php:234
+msgid ""
+"Typically a https://1drv.ms/... link from OneDrive → right-click folder → "
+"Share → Copy link."
+msgstr ""
+"Vanligvis en https://1drv.ms/...-lenke fra OneDrive → høyreklikk mappen → "
+"Del → Kopier kobling."
+
+#: templates/admin-page.php:241
+msgid ""
+"Controls who can view this document library on the front end. Public = "
+"anyone, Logged-in users = only WordPress users who are signed in, Specific "
+"roles = only users with the selected roles."
+msgstr ""
+"Bestemmer hvem som kan se dette dokumentbiblioteket på nettstedet. Offentlig "
+"= alle, Innloggede brukere = bare WordPress-brukere som er logget inn, "
+"Spesifikke roller = bare brukere med de valgte rollene."
+
+#: templates/admin-page.php:246
+msgid "Public"
+msgstr "Offentlig"
+
+#: templates/admin-page.php:247
+msgid "Logged-in users"
+msgstr "Innloggede brukere"
+
+#: templates/admin-page.php:248
+msgid "Specific roles"
+msgstr "Spesifikke roller"
+
+#: templates/admin-page.php:254
+msgid "Allowed roles"
+msgstr "Tillatte roller"
+
+#: templates/admin-page.php:255
+msgid ""
+"Select which user roles can view this library. Only applies when Access is "
+"set to Specific roles."
+msgstr ""
+"Velg hvilke brukerroller som kan se dette biblioteket. Gjelder bare når "
+"Tilgang er satt til Spesifikke roller."
+
+#: templates/admin-page.php:268
+msgid "Customization"
+msgstr "Tilpasning"
+
+#: templates/admin-page.php:273
+msgid "Hide Open button"
+msgstr "Skjul Åpne-knappen"
+
+#: templates/admin-page.php:274
+msgid ""
+"Hides the Open button that opens the file in OneDrive. Files can still be "
+"downloaded unless Download is also hidden."
+msgstr ""
+"Skjuler Åpne-knappen som åpner filen i OneDrive. Filer kan fortsatt lastes "
+"ned med mindre Last ned også er skjult."
+
+#: templates/admin-page.php:278
+msgid "Hide Download button"
+msgstr "Skjul Last ned-knappen"
+
+#: templates/admin-page.php:279
+msgid ""
+"Hides the Download button. Files can still be opened in OneDrive unless Open "
+"is also hidden."
+msgstr ""
+"Skjuler Last ned-knappen. Filer kan fortsatt åpnes i OneDrive med mindre "
+"Åpne også er skjult."
+
+#: templates/admin-page.php:283
+msgid "Remove header from frontend"
+msgstr "Fjern toppteksten på nettstedet"
+
+#: templates/admin-page.php:284
+msgid ""
+"Removes the library title and breadcrumb navigation bar shown above the file "
+"list on the front end."
+msgstr ""
+"Fjerner bibliotekstittelen og navigasjonsstien som vises over fillisten på "
+"nettstedet."
+
+#: templates/admin-page.php:288
+msgid "Icon is preview of file content"
+msgstr "Ikonet viser forhåndsvisning av filinnholdet"
+
+#: templates/admin-page.php:289
+msgid ""
+"Shows a thumbnail image preview for image files instead of a generic file "
+"icon. May slightly slow down loading for large folders."
+msgstr ""
+"Viser et miniatyrbilde for bildefiler i stedet for et generelt filikon. Kan "
+"gjøre innlastingen litt tregere for store mapper."
+
+#: templates/admin-page.php:292
+msgid "Frontend language"
+msgstr "Språk på nettstedet"
+
+#: templates/admin-page.php:293
+msgid ""
+"The language used for UI elements (buttons, labels, breadcrumbs) in the "
+"embedded library. Defaults to the WordPress site language."
+msgstr ""
+"Språket som brukes for elementer i grensesnittet (knapper, etiketter, "
+"navigasjonssti) i det innebygde biblioteket. Standard er nettstedets språk i "
+"WordPress."
+
+#: templates/admin-page.php:295
+msgid "Default (site language)"
+msgstr "Standard (nettstedets språk)"
+
+#: templates/admin-page.php:306
+msgid "Root folder label"
+msgstr "Navn på rotmappen"
+
+#: templates/admin-page.php:307
+msgid ""
+"Custom label for the top-level folder shown in the breadcrumb navigation. "
+"Leave blank to use the folder name from OneDrive."
+msgstr ""
+"Eget navn på toppmappen som vises i navigasjonsstien. La feltet stå tomt for "
+"å bruke mappenavnet fra OneDrive."
+
+#: templates/admin-page.php:315
+msgid "Allowed file extensions"
+msgstr "Tillatte filendelser"
+
+#: templates/admin-page.php:316
+msgid ""
+"Comma-separated list of file extensions to show (e.g. pdf,docx,xlsx). Leave "
+"blank to show all file types. No dots needed."
+msgstr ""
+"Kommaseparert liste over filendelser som skal vises (f.eks. pdf,docx,xlsx). "
+"La feltet stå tomt for å vise alle filtyper. Punktum er ikke nødvendig."
+
+#: templates/admin-page.php:322
+msgid "Leave blank to show all file types."
+msgstr "La feltet stå tomt for å vise alle filtyper."
+
+#: templates/admin-page.php:329
+msgid "Update Library"
+msgstr "Oppdater bibliotek"
+
+#: templates/admin-page.php:332
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: templates/admin-page.php:346
+msgid "-FROM THE DEVELOPER-"
+msgstr "-FRA UTVIKLEREN-"
+
+#: templates/admin-page.php:350
+msgid "Developer webpage"
+msgstr "Utviklerens nettside"
+
+#: templates/admin-page.php:360
+msgid "Other plugins"
+msgstr "Andre tillegg"
+
+#: templates/admin-page.php:364
+msgid "seljeDrive Document Library for Google Drive"
+msgstr "seljeDrive dokumentbibliotek for Google Disk"
+
+#: templates/admin-page.php:369
+msgid "selje Visitors Flags"
+msgstr "selje Visitors Flags"
+
+#: templates/admin-page.php:374
+msgid "Other software"
+msgstr "Annen programvare"
+
+#: templates/admin-page.php:378
+msgid ""
+"Leagues 4 Friends - Run any league or tournament with your friends or foes"
+msgstr ""
+"Leagues 4 Friends – Sett opp alle slags turneringer på din mobil og "
+"konkurrer med venner og fiender"
+
+#: templates/admin-page.php:383
+msgid "sTimeFlow - timeline builder"
+msgstr "sTimeFlow – tidslinjeverktøy"
+
+#: templates/admin-page.php:388
+msgid "skrivline - your notetaking app"
+msgstr "skrivline – notatappen din"
+
+#: templates/admin-page.php:393
+msgid "Contact"
+msgstr "Kontakt"
+
+#: templates/admin-page.php:397
+msgid "Discord"
+msgstr "Discord"
+
+#: templates/admin-page.php:402
+msgid "seljeSoft"
+msgstr "seljeSoft"
+
+#: templates/admin-page.php:407
+msgid "Visit our vacation homes"
+msgstr "Besøk våre feriehus"
+
+#: templates/admin-page.php:411
+msgid "Sansel Rental - your vacation homes in Norway and Spain"
+msgstr "Sansel Rental – dine feriehus i Norge og Spania"
+
+#: templates/admin-page.php:427
+msgid "Close"
+msgstr "Lukk"
